@@ -13,5 +13,6 @@ R studioで処理を実行する必要がある。
   * kInputFileName:入力ファイルのファイル名
   * kOutputDirPath:現在未使用（設定しても反映されない）
   * kOutputFileName:現在未使用（設定しても反映されない）
-* 「knit」をクリックする。パッケージのインストールやアップデートを促された場合は、画面に従ってインストール、アップデートを行う。
+* 「knit」をクリックする。  
+  パッケージのインストールやアップデートを促された場合は、画面に従ってインストール、アップデートを行う。
 ![img](https://user-images.githubusercontent.com/24307469/143516534-a760fb2f-850a-4dba-bc06-f5da648a6b84.png)
