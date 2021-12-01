@@ -1,8 +1,8 @@
 # 4-output-docx.Rmd
 ## 概要
-3-summarize-by-grade.Rを実行して出力されたファイルから、.docx形式のレポートを作成する。  
+VISITおよび有害事象のGRADEに関する頻度集計結果を入力ファイルとしてWord形式のレポートを作成する。  
 R studioで処理を実行する必要がある。  
-レポート出力先は4-output-docx.Rmdと同じディレクトリになる。  
+レポート出力先は4-output-docx.Rmdと同じディレクトリ、レポート名は「4-output-docx.docx」となる。    
 ## 前提条件
 * 入力ファイルが3-summarize-by-grade.Rを実行して出力されたファイルである。
 ## 実行手順
