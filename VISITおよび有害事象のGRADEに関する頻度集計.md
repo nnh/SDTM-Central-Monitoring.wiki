@@ -1,4 +1,5 @@
-# 3-summarize-by-grade.R
+## プログラム名
+3-summarize-by-grade.R
 ## 概要
 VISITおよび有害事象のGRADEに関する頻度集計を行い、その結果をファイル出力する。  
 同一の症例, VISIT, 有害事象において複数GRADEのオブザベーションが存在した場合は最悪の値のみ採用する。  
